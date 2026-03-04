@@ -1,0 +1,46 @@
+.parent {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(6, 1fr);
+    grid-column-gap: 0px;
+    grid-row-gap: 0px;
+    width: 500px;
+    height: 350px;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.div1 {
+    grid-area: 1 / 1 / 4 / 3;
+    background-color: #2B5495;
+}
+
+.div2 {
+    grid-area: 1 / 3 / 7 / 4;
+    background-color: #FF0000;
+}
+
+.div3 {
+    grid-area: 4 / 2 / 6 / 3;
+    background-color: #F3812E;
+}
+
+.div4 {
+    grid-area: 6 / 2 / 7 / 3;
+    background-color: #4472C4;
+}
+
+.div5 {
+    grid-area: 4 / 1 / 5 / 2;
+    background-color: #F8CEB1;
+}
+
+.div6 {
+    grid-area: 5 / 1 / 7 / 2;
+    background-color: #FFC000;
+}
